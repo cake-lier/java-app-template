@@ -1,4 +1,4 @@
-FROM eclipse-temurin:21.0.7_6-jre
+FROM eclipse-temurin:21.0.13.1_2-jre
 
 RUN mkdir /opt/app
 COPY application.conf /opt/app/
